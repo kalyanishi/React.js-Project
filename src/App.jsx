@@ -1,12 +1,15 @@
-
 import React from 'react'
+import Card from './02 - components/Card'
+// import Navbar from './02 - components/Navbar';
 
 const App = () => {
   return (
     <div>
-      <h1>Starting of ract journey</h1>
+      <Card />
+    
     </div>
-  )
-}
+
+  );
+};
 
 export default App
